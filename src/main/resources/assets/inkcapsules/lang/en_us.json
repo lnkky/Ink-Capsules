@@ -1,0 +1,12 @@
+{
+  "item.inkcapsules.ink_capsule": "Ink Capsule",
+  "item.inkcapsules.filled_ink_capsule": "Ink Capsule",
+  "item.inkcapsules.named_ink_capsule": "%s Ink Capsule",
+  "message.inkcapsules.capture_missing": "That Pokémon could not be packed.",
+  "message.inkcapsules.capture_not_owner": "You can only pack your own sent-out Cobblemon.",
+  "message.inkcapsules.capture_battling": "You cannot pack a Pokémon while it is battling.",
+  "message.inkcapsules.capture_success": "Packed %s into an Ink Capsule.",
+  "message.inkcapsules.release_missing": "This Ink Capsule is missing Pokémon data.",
+  "message.inkcapsules.release_failed": "Could not release that Pokémon.",
+  "message.inkcapsules.release_success": "Released %s from the Ink Capsule."
+}
